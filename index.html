@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color: royalblue;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+        <style>
+  .pushable {
+    background: hsl(340deg 100% 32%);
+    border-radius: 12px;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    outline-offset: 4px;
+  }
+  .front {
+    display: block;
+    padding: 12px 42px;
+    border-radius: 12px;
+    font-size: 1.25rem;
+    background: hsl(345deg 100% 47%);
+    color: white;
+    transform: translateY(-6px);
+  }
+
+  .pushable:active .front {
+    transform: translateY(-2px);
+  }
+</style>
+
+<button onclick="document.location='http://127.0.0.1:5500/html.html'" class="pushable">
+  <span class="front">
+    my information
+  </span>
+</button>
+</head>
+<img src="https://media.licdn.com/dms/image/v2/C5612AQFQoZYhlduycA/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1626287779419?e=2147483647&v=beta&t=qJRYeRAH07qsyRsjSX6IbBiDcMwQrUVEzd1M-vfhsSQ" alt=" width="1100px" height="1000px">
+<body>
+</body>
+</html>
